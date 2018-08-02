@@ -1,0 +1,1 @@
+I trained the StarGAN with my own datasets Norland, four seasons of the same route. The samples in stargan_custom are several big photos with 16*6 small photos. I supposed that each **column** should be with the same attribute like spring or winter. However,  each row is the same. 
